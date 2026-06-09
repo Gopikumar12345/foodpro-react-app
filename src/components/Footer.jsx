@@ -10,7 +10,6 @@ function Footer() {
     >
       <div className="container">
         <div className="row">
-
           {/* Logo Section */}
           <div className="col-md-3 mb-4">
             <h1
@@ -19,19 +18,15 @@ function Footer() {
                 fontWeight: "bold",
               }}
             >
-              🍽 FoodPro
+              📦FoodPro
             </h1>
 
-            <p style={{ color: "#cccccc" }}>
-              © 2026 FoodPro Limited
-            </p>
+            <p style={{ color: "#cccccc" }}>© 2026 FoodPro Limited</p>
           </div>
 
           {/* Company */}
           <div className="col-md-3 mb-4">
-            <h5 className="fw-bold mb-3">
-              Company
-            </h5>
+            <h5 className="fw-bold mb-3">Company</h5>
 
             <p>About Us</p>
             <p>Careers</p>
@@ -42,17 +37,13 @@ function Footer() {
 
           {/* Contact */}
           <div className="col-md-3 mb-4">
-            <h5 className="fw-bold mb-3">
-              Contact Us
-            </h5>
+            <h5 className="fw-bold mb-3">Contact Us</h5>
 
             <p>Help & Support</p>
             <p>Partner With Us</p>
             <p>Ride With Us</p>
 
-            <h5 className="fw-bold mt-4 mb-3">
-              Legal
-            </h5>
+            <h5 className="fw-bold mt-4 mb-3">Legal</h5>
 
             <p>Terms & Conditions</p>
             <p>Privacy Policy</p>
@@ -61,26 +52,19 @@ function Footer() {
 
           {/* Available Cities */}
           <div className="col-md-3 mb-4">
-            <h5 className="fw-bold mb-3">
-              Available In
-            </h5>
+            <h5 className="fw-bold mb-3">Available In</h5>
 
-            <p>Bangalore</p>
-            <p>Mumbai</p>
+            <p>Kolkata</p>
+            <p>MP</p>
             <p>Pune</p>
-            <p>Delhi</p>
+            <p>New Delhi</p>
             <p>Hyderabad</p>
             <p>Chennai</p>
 
-            <h5 className="fw-bold mt-4 mb-3">
-              Social Links
-            </h5>
+            <h5 className="fw-bold mt-4 mb-3">Social Links</h5>
 
-            <div style={{ fontSize: "28px" }}>
-              📘 📷 🐦 ▶️
-            </div>
+            <div style={{ fontSize: "28px" }}>📘 📷 🐦 ▶️</div>
           </div>
-
         </div>
 
         <hr

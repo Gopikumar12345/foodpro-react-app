@@ -12,30 +12,30 @@ function Navbar() {
 
   return (
     <nav className="navbar navbar-dark bg-dark px-4">
-      <h4 className="text-warning">🍽 FoodPro</h4>
+      <h4 className="text-warning">📦 FoodPro</h4>
 
-      <div>
-        <Link to="/dashboard" className="btn btn-light me-2">
+      <div className="d-flex gap-2 flex-wrap">
+        <Link to="/dashboard" className="btn btn-light btn-sm">
           Dashboard
         </Link>
 
-        <Link to="/food" className="btn btn-warning me-2">
+        <Link to="/food" className="btn btn-warning btn-sm">
           Food ({cart.length})
         </Link>
 
         <Link to="/contact" className="btn btn-info btn-sm">
-  Contact
-</Link>
+          Contact
+        </Link>
 
-<Link to="/profile" className="btn btn-success btn-sm">
-  Profile
-</Link>
-<Link to="/chat" className="btn btn-secondary btn-sm">
-  Chat
-</Link>
+        <Link to="/profile" className="btn btn-success btn-sm">
+          Profile
+        </Link>
 
+        <Link to="/chat" className="btn btn-secondary btn-sm">
+          Chat
+        </Link>
 
-        <button onClick={logout} className="btn btn-danger">
+        <button onClick={logout} className="btn btn-danger btn-sm">
           Logout
         </button>
       </div>

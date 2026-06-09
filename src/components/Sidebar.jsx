@@ -13,17 +13,14 @@ function Sidebar() {
   return (
     <>
       {/* Mobile Menu Button */}
-      <button
-        className="menu-btn"
-        onClick={() => setOpen(!open)}
-      >
+      <button className="menu-btn" onClick={() => setOpen(!open)}>
         ☰
       </button>
 
       <div className={`sidebar ${open ? "show-sidebar" : ""}`}>
         <div>
           <div className="sidebar-logo">
-            <h2>🍽 FoodPro</h2>
+            <h2>📦 FoodPro</h2>
             <p>Admin Panel</p>
           </div>
 
@@ -50,12 +47,12 @@ function Sidebar() {
               <Link to="/profile">👤 Profile</Link>
             </li>
             <li>
-  <Link to="/api">🌐 API Demo</Link>
-</li>
+              <Link to="/api">🌐 API Demo</Link>
+            </li>
 
-<li>
-  <Link to="/exam">📝 Online Exam</Link>
-</li>
+            <li>
+              <Link to="/exam">📝 Online Exam</Link>
+            </li>
 
             <li>
               <Link to="/checkout">💳 Payments</Link>
@@ -63,10 +60,7 @@ function Sidebar() {
           </ul>
         </div>
 
-        <button
-          className="btn btn-danger w-100"
-          onClick={logout}
-        >
+        <button className="btn btn-danger w-100" onClick={logout}>
           🚪 Logout
         </button>
       </div>

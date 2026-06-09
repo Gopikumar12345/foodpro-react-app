@@ -33,16 +33,13 @@ function Contact() {
       return;
     }
 
-    const response = await fetch(
-      "https://jsonplaceholder.typicode.com/posts",
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(form),
-      }
-    );
+    const response = await fetch("https://jsonplaceholder.typicode.com/posts", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(form),
+    });
 
     const data = await response.json();
 
@@ -107,14 +104,11 @@ function Contact() {
 
   return (
     <div className="container mt-5">
-
       <div className="contact-card">
-
         <h1>📞 Contact Us</h1>
         <p>We will get back to you soon</p>
 
         <form onSubmit={handleSubmit}>
-
           <input
             type="text"
             name="name"
@@ -139,65 +133,42 @@ function Contact() {
             onChange={handleChange}
           ></textarea>
 
-          <button type="submit">
-            POST API (Send Message)
-          </button>
-
+          <button type="submit">Send Message</button>
         </form>
 
         {submitted && (
-          <p className="success-msg">
-            ✅ Message Sent Successfully!
-          </p>
+          <p className="success-msg">✅ Message Sent Successfully!</p>
         )}
 
         <hr />
 
         <div className="d-grid gap-2">
-
-          <button
-            className="btn btn-primary"
-            onClick={handlePut}
-          >
+          <button className="btn btn-primary" onClick={handlePut}>
             PUT API
           </button>
 
-          <button
-            className="btn btn-warning"
-            onClick={handlePatch}
-          >
+          <button className="btn btn-warning" onClick={handlePatch}>
             PATCH API
           </button>
 
-          <button
-            className="btn btn-danger"
-            onClick={handleDelete}
-          >
+          <button className="btn btn-danger" onClick={handleDelete}>
             DELETE API
           </button>
-
         </div>
-
       </div>
 
       {/* GET API DATA */}
 
       <div className="mt-5">
-
         <h2>🌐 GET API Users</h2>
 
         {users.map((user) => (
-          <div
-            key={user.id}
-            className="card p-3 mb-3"
-          >
+          <div key={user.id} className="card p-3 mb-3">
             <h5>{user.name}</h5>
             <p>{user.email}</p>
           </div>
         ))}
-
       </div>
-
     </div>
   );
 }
