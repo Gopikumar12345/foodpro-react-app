@@ -11,9 +11,10 @@ function Navbar() {
   };
 
   return (
-    <nav className="navbar navbar-dark bg-dark px-4">
+    // <nav className="navbar navbar-dark bg-dark px-4">
+    <nav className="navbar navbar-dark bg-dark px-4 fixed-top">
+      {" "}
       <h4 className="text-warning">📦 FoodPro</h4>
-
       <div className="d-flex gap-2 flex-wrap">
         <Link to="/dashboard" className="btn btn-light btn-sm">
           Dashboard
@@ -32,7 +33,7 @@ function Navbar() {
         </Link>
 
         <Link to="/chat" className="btn btn-secondary btn-sm">
-          Chat
+          AI Chat
         </Link>
 
         <button onClick={logout} className="btn btn-danger btn-sm">

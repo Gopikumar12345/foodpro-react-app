@@ -33,28 +33,12 @@ function Food() {
 
   const foods = [
     {
-      id: 1,
-      name: "Pizza",
-      restaurant: "Dominos",
-      category: "Fast Food",
-      price: 299,
-      img: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800",
-    },
-    {
       id: 19,
       name: "Samosa",
       restaurant: "Tea Time",
       category: "Snacks",
       price: 49,
       img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800",
-    },
-    {
-      id: 2,
-      name: "Burger",
-      restaurant: "Burger King",
-      category: "Fast Food",
-      price: 199,
-      img: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
     },
 
     {
@@ -82,6 +66,14 @@ function Food() {
       img: "https://images.unsplash.com/photo-1576107232684-1279f390859f?w=800",
     },
     {
+      id: 1,
+      name: "Pizza",
+      restaurant: "Dominos",
+      category: "Fast Food",
+      price: 299,
+      img: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800",
+    },
+    {
       id: 7,
       name: "Paneer Tikka",
       restaurant: "Punjabi Tadka",
@@ -104,6 +96,14 @@ function Food() {
       category: "Chinese",
       price: 189,
       img: "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=800",
+    },
+    {
+      id: 2,
+      name: "Burger",
+      restaurant: "Burger King",
+      category: "Fast Food",
+      price: 199,
+      img: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
     },
     {
       id: 10,
@@ -188,9 +188,10 @@ function Food() {
       <div
         className="mb-5"
         style={{
-          background: "linear-gradient(135deg,#fc8019,#ff9f43)",
-          borderRadius: "30px",
-          padding: "60px 30px",
+          // background: "linear-gradient(135deg,#fc8019,#ff9f43)",
+          background: "linear-gradient(135deg,#141e30,#243b55)",
+          borderRadius: "40px",
+          padding: "70px 30px",
           color: "white",
           overflow: "hidden",
         }}
@@ -248,7 +249,10 @@ function Food() {
       {/* WHAT'S ON YOUR MIND */}
 
       <div className="container my-5">
-        <h2 className="fw-bold mb-4">What's on your mind?</h2>
+        <h2 className="fw-bold mb-4">
+          {" "}
+          Fresh food, fast delivery, and amazing taste — made for your cravings.
+        </h2>
 
         <div className="row text-center">
           {foods.map((item) => (
